@@ -16,10 +16,10 @@
             <p class="nav-title text-2xl">Oceanesia</p>
         </div>
         <div class="nav-list flex items-center gap-5 text-sm md:text-base">
-            <a href="index.html" class="hover:text-gray-300">Home</a>
-            <a href="#features" class="hover:text-gray-300">Our Features</a>
-            <a href="#articles" class="hover:text-gray-300">Articles</a>
-            <a href="#contact" class="hover:text-gray-300">Contact</a>
+            <a href="/" class="hover:opacity-75">Home</a>
+            <a href="#features" class="hover:opacity-75">Our Features</a>
+            <a href="#articles" class="hover:opacity-75">Articles</a>
+            <a href="#contact" class="hover:opacity-75">Contact</a>
         </div>
     </nav>
 
@@ -112,93 +112,99 @@
             </div>
             <h1 class="title-text text-3xl my-4 text-center">Most visited diving and snorkeling sites in Indonesia</h1>
             <div class="diving-list grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
-                <div class="diving relative w-auto h-[400px] overflow-hidden rounded group">
-                    <div
-                        class="absolute inset-0 bg-[url('./images/padangbai.jpg')] bg-cover bg-center transition-transform duration-500 group-hover:scale-110">
-                    </div>
-
-                    <!-- overlay -->
-                    <div class="absolute inset-0 bg-black/40"></div>
-
-                    <div class="relative z-10 flex flex-col justify-end h-full p-4 text-white">
-                        <div class="flex items-center gap-3">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#FFFFFF"
-                                viewBox="0 0 256 256">
-                                <path
-                                    d="M112,80a16,16,0,1,1,16,16A16,16,0,0,1,112,80ZM64,80a64,64,0,0,1,128,0c0,59.95-57.58,93.54-60,94.95a8,8,0,0,1-7.94,0C121.58,173.54,64,140,64,80Zm16,0c0,42.2,35.84,70.21,48,78.5,12.15-8.28,48-36.3,48-78.5a48,48,0,0,0-96,0Zm122.77,67.63a8,8,0,0,0-5.54,15C213.74,168.74,224,176.92,224,184c0,13.36-36.52,32-96,32s-96-18.64-96-32c0-7.08,10.26-15.26,26.77-21.36a8,8,0,0,0-5.54-15C29.22,156.49,16,169.41,16,184c0,31.18,57.71,48,112,48s112-16.82,112-48C240,169.41,226.78,156.49,202.77,147.63Z">
-                                </path>
-                            </svg>
-                            <p class="text-sm">Kec. Karangasem, Bali</p>
+                <a href="detail.html">
+                    <div class="diving relative w-auto h-[400px] overflow-hidden rounded group">
+                        <div
+                            class="absolute inset-0 bg-[url('./images/padangbai.jpg')] bg-cover bg-center transition-transform duration-500 group-hover:scale-110">
                         </div>
-                        <div class="flex items-center justify-between gap-3">
-                            <h1 class="text-3xl font-bold">Padang Bai</h1>
-                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#FFFFFF"
-                                viewBox="0 0 256 256">
-                                <path
-                                    d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z">
-                                </path>
-                            </svg>
-                        </div>
-                    </div>
-                </div>
-                <div class="diving relative w-auto h-[400px] overflow-hidden rounded group">
-                    <div
-                        class="absolute inset-0 bg-[url('./images/komodo.jpg')] bg-cover bg-center transition-transform duration-500 group-hover:scale-110">
-                    </div>
 
-                    <!-- overlay -->
-                    <div class="absolute inset-0 bg-black/40"></div>
+                        <!-- overlay -->
+                        <div class="absolute inset-0 bg-black/40"></div>
 
-                    <div class="relative z-10 flex flex-col justify-end h-full p-4 text-white">
-                        <div class="flex items-center gap-3">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#FFFFFF"
-                                viewBox="0 0 256 256">
-                                <path
-                                    d="M112,80a16,16,0,1,1,16,16A16,16,0,0,1,112,80ZM64,80a64,64,0,0,1,128,0c0,59.95-57.58,93.54-60,94.95a8,8,0,0,1-7.94,0C121.58,173.54,64,140,64,80Zm16,0c0,42.2,35.84,70.21,48,78.5,12.15-8.28,48-36.3,48-78.5a48,48,0,0,0-96,0Zm122.77,67.63a8,8,0,0,0-5.54,15C213.74,168.74,224,176.92,224,184c0,13.36-36.52,32-96,32s-96-18.64-96-32c0-7.08,10.26-15.26,26.77-21.36a8,8,0,0,0-5.54-15C29.22,156.49,16,169.41,16,184c0,31.18,57.71,48,112,48s112-16.82,112-48C240,169.41,226.78,156.49,202.77,147.63Z">
-                                </path>
-                            </svg>
-                            <p class="text-sm">Komodo National Park, NTT</p>
-                        </div>
-                        <div class="flex items-center justify-between gap-3">
-                            <h1 class="text-3xl font-bold">Crystal Rock</h1>
-                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#FFFFFF"
-                                viewBox="0 0 256 256">
-                                <path
-                                    d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z">
-                                </path>
-                            </svg>
+                        <div class="relative z-10 flex flex-col justify-end h-full p-4 text-white">
+                            <div class="flex items-center gap-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#FFFFFF"
+                                    viewBox="0 0 256 256">
+                                    <path
+                                        d="M112,80a16,16,0,1,1,16,16A16,16,0,0,1,112,80ZM64,80a64,64,0,0,1,128,0c0,59.95-57.58,93.54-60,94.95a8,8,0,0,1-7.94,0C121.58,173.54,64,140,64,80Zm16,0c0,42.2,35.84,70.21,48,78.5,12.15-8.28,48-36.3,48-78.5a48,48,0,0,0-96,0Zm122.77,67.63a8,8,0,0,0-5.54,15C213.74,168.74,224,176.92,224,184c0,13.36-36.52,32-96,32s-96-18.64-96-32c0-7.08,10.26-15.26,26.77-21.36a8,8,0,0,0-5.54-15C29.22,156.49,16,169.41,16,184c0,31.18,57.71,48,112,48s112-16.82,112-48C240,169.41,226.78,156.49,202.77,147.63Z">
+                                    </path>
+                                </svg>
+                                <p class="text-sm">Kec. Karangasem, Bali</p>
+                            </div>
+                            <div class="flex items-center justify-between gap-3">
+                                <h1 class="text-3xl font-bold">Padang Bai</h1>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#FFFFFF"
+                                    viewBox="0 0 256 256">
+                                    <path
+                                        d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z">
+                                    </path>
+                                </svg>
+                            </div>
                         </div>
                     </div>
-                </div>
-                <div class="diving relative w-auto h-[400px] overflow-hidden rounded group">
-                    <div
-                        class="absolute inset-0 bg-[url('./images/mandolin.jpg')] bg-cover bg-center transition-transform duration-500 group-hover:scale-110">
-                    </div>
-
-                    <!-- overlay -->
-                    <div class="absolute inset-0 bg-black/40"></div>
-
-                    <div class="relative z-10 flex flex-col justify-end h-full p-4 text-white">
-                        <div class="flex items-center gap-3">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#FFFFFF"
-                                viewBox="0 0 256 256">
-                                <path
-                                    d="M112,80a16,16,0,1,1,16,16A16,16,0,0,1,112,80ZM64,80a64,64,0,0,1,128,0c0,59.95-57.58,93.54-60,94.95a8,8,0,0,1-7.94,0C121.58,173.54,64,140,64,80Zm16,0c0,42.2,35.84,70.21,48,78.5,12.15-8.28,48-36.3,48-78.5a48,48,0,0,0-96,0Zm122.77,67.63a8,8,0,0,0-5.54,15C213.74,168.74,224,176.92,224,184c0,13.36-36.52,32-96,32s-96-18.64-96-32c0-7.08,10.26-15.26,26.77-21.36a8,8,0,0,0-5.54-15C29.22,156.49,16,169.41,16,184c0,31.18,57.71,48,112,48s112-16.82,112-48C240,169.41,226.78,156.49,202.77,147.63Z">
-                                </path>
-                            </svg>
-                            <p class="text-sm">Bunaken National Park, Sulawesi Utara</p>
+                </a>
+                <a href="detail.html">
+                    <div class="diving relative w-auto h-[400px] overflow-hidden rounded group">
+                        <div
+                            class="absolute inset-0 bg-[url('./images/komodo.jpg')] bg-cover bg-center transition-transform duration-500 group-hover:scale-110">
                         </div>
-                        <div class="flex items-center justify-between gap-3">
-                            <h1 class="text-3xl font-bold">Mandolin Reef</h1>
-                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#FFFFFF"
-                                viewBox="0 0 256 256">
-                                <path
-                                    d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z">
-                                </path>
-                            </svg>
+
+                        <!-- overlay -->
+                        <div class="absolute inset-0 bg-black/40"></div>
+
+                        <div class="relative z-10 flex flex-col justify-end h-full p-4 text-white">
+                            <div class="flex items-center gap-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#FFFFFF"
+                                    viewBox="0 0 256 256">
+                                    <path
+                                        d="M112,80a16,16,0,1,1,16,16A16,16,0,0,1,112,80ZM64,80a64,64,0,0,1,128,0c0,59.95-57.58,93.54-60,94.95a8,8,0,0,1-7.94,0C121.58,173.54,64,140,64,80Zm16,0c0,42.2,35.84,70.21,48,78.5,12.15-8.28,48-36.3,48-78.5a48,48,0,0,0-96,0Zm122.77,67.63a8,8,0,0,0-5.54,15C213.74,168.74,224,176.92,224,184c0,13.36-36.52,32-96,32s-96-18.64-96-32c0-7.08,10.26-15.26,26.77-21.36a8,8,0,0,0-5.54-15C29.22,156.49,16,169.41,16,184c0,31.18,57.71,48,112,48s112-16.82,112-48C240,169.41,226.78,156.49,202.77,147.63Z">
+                                    </path>
+                                </svg>
+                                <p class="text-sm">Komodo National Park, NTT</p>
+                            </div>
+                            <div class="flex items-center justify-between gap-3">
+                                <h1 class="text-3xl font-bold">Crystal Rock</h1>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#FFFFFF"
+                                    viewBox="0 0 256 256">
+                                    <path
+                                        d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z">
+                                    </path>
+                                </svg>
+                            </div>
                         </div>
                     </div>
-                </div>
+                </a>
+                <a href="detail.html">
+                    <div class="diving relative w-auto h-[400px] overflow-hidden rounded group">
+                        <div
+                            class="absolute inset-0 bg-[url('./images/mandolin.jpg')] bg-cover bg-center transition-transform duration-500 group-hover:scale-110">
+                        </div>
+
+                        <!-- overlay -->
+                        <div class="absolute inset-0 bg-black/40"></div>
+
+                        <div class="relative z-10 flex flex-col justify-end h-full p-4 text-white">
+                            <div class="flex items-center gap-3">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#FFFFFF"
+                                    viewBox="0 0 256 256">
+                                    <path
+                                        d="M112,80a16,16,0,1,1,16,16A16,16,0,0,1,112,80ZM64,80a64,64,0,0,1,128,0c0,59.95-57.58,93.54-60,94.95a8,8,0,0,1-7.94,0C121.58,173.54,64,140,64,80Zm16,0c0,42.2,35.84,70.21,48,78.5,12.15-8.28,48-36.3,48-78.5a48,48,0,0,0-96,0Zm122.77,67.63a8,8,0,0,0-5.54,15C213.74,168.74,224,176.92,224,184c0,13.36-36.52,32-96,32s-96-18.64-96-32c0-7.08,10.26-15.26,26.77-21.36a8,8,0,0,0-5.54-15C29.22,156.49,16,169.41,16,184c0,31.18,57.71,48,112,48s112-16.82,112-48C240,169.41,226.78,156.49,202.77,147.63Z">
+                                    </path>
+                                </svg>
+                                <p class="text-sm">Bunaken National Park, Sulawesi Utara</p>
+                            </div>
+                            <div class="flex items-center justify-between gap-3">
+                                <h1 class="text-3xl font-bold">Mandolin Reef</h1>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#FFFFFF"
+                                    viewBox="0 0 256 256">
+                                    <path
+                                        d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z">
+                                    </path>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </a>
             </div>
         </section>
 
@@ -212,53 +218,32 @@
             <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mt-8">
                 <div class="article mb-4">
                     <img src="images/padangbai.jpg" alt="">
-                    <div class="location flex items-center my-2">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#4B5563"
-                            viewBox="0 0 256 256">
-                            <path
-                                d="M128,64a40,40,0,1,0,40,40A40,40,0,0,0,128,64Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,128Zm0-112a88.1,88.1,0,0,0-88,88c0,31.4,14.51,64.68,42,96.25a254.19,254.19,0,0,0,41.45,38.3,8,8,0,0,0,9.18,0A254.19,254.19,0,0,0,174,200.25c27.45-31.57,42-64.85,42-96.25A88.1,88.1,0,0,0,128,16Zm0,206c-16.53-13-72-60.75-72-118a72,72,0,0,1,144,0C200,161.23,144.53,209,128,222Z">
-                            </path>
-                        </svg>
-                        <p class="text-sm text-gray-600">Kec. Karangasem, Bali</p>
-                    </div>
-                    <h1 class="title-text text-lg">Simak Tips Diving untuk Pemula Ini!</h1>
+                    <p class="my-3 text-sm text-gray-600">By Jane Doe</p>
+                    <h1 class="title-text text-xl">Simak Tips Diving untuk Pemula Ini!</h1>
                     <h5 class="text-base truncate">Bagi pemula, diving bisa menjadi aktivitas yang menantang sekaligus
                         menyenangkan. Namun, untuk
                         memastikan pengalaman diving Anda aman dan menyenangkan, diperlukan persiapan yang matang dan
                         pemahaman tentang dasar-dasar menyelam.</h5>
+                    <p class="mt-3 text-sm text-gray-600">30 Sept</p>
                 </div>
                 <div class="article mb-4">
                     <img src="images/komodo.jpg" alt="">
-                    <div class="location flex items-center my-2">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#4B5563"
-                            viewBox="0 0 256 256">
-                            <path
-                                d="M128,64a40,40,0,1,0,40,40A40,40,0,0,0,128,64Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,128Zm0-112a88.1,88.1,0,0,0-88,88c0,31.4,14.51,64.68,42,96.25a254.19,254.19,0,0,0,41.45,38.3,8,8,0,0,0,9.18,0A254.19,254.19,0,0,0,174,200.25c27.45-31.57,42-64.85,42-96.25A88.1,88.1,0,0,0,128,16Zm0,206c-16.53-13-72-60.75-72-118a72,72,0,0,1,144,0C200,161.23,144.53,209,128,222Z">
-                            </path>
-                        </svg>
-                        <p class="text-sm text-gray-600">Komodo National Park, NTT</p>
-                    </div>
-                    <h1 class="title-text text-lg">Wisata Underrated Diving di Indonesia</h1>
+                    <p class="my-3 text-sm text-gray-600">By Aura Putri</p>
+                    <h1 class="title-text text-xl">Wisata Underrated Diving di Indonesia</h1>
                     <h5 class="text-base truncate">Sebagai negara kepulauan terbesar di dunia dengan jumlah pulau
                         mencapai 17.000, Indonesia tidak
                         pernah kehabisan destinasi menarik untuk dikunjungi, termasuk pulau wisata underrated yang
                         pesonanya belum diketahui banyak orang.</h5>
+                    <p class="mt-3 text-sm text-gray-600">30 Sept</p>
                 </div>
                 <div class="article mb-4">
                     <img src="images/mandolin.jpg" alt="">
-                    <div class="location flex items-center my-2">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#4B5563"
-                            viewBox="0 0 256 256">
-                            <path
-                                d="M128,64a40,40,0,1,0,40,40A40,40,0,0,0,128,64Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,128Zm0-112a88.1,88.1,0,0,0-88,88c0,31.4,14.51,64.68,42,96.25a254.19,254.19,0,0,0,41.45,38.3,8,8,0,0,0,9.18,0A254.19,254.19,0,0,0,174,200.25c27.45-31.57,42-64.85,42-96.25A88.1,88.1,0,0,0,128,16Zm0,206c-16.53-13-72-60.75-72-118a72,72,0,0,1,144,0C200,161.23,144.53,209,128,222Z">
-                            </path>
-                        </svg>
-                        <p class="text-sm text-gray-600">Bunaken National Park, Sulawesi Utara</p>
-                    </div>
-                    <h1 class="title-text text-lg">10 Rekomendasi Spot Snorkeling</h1>
+                    <p class="my-3 text-sm text-gray-600">By John Doe</p>
+                    <h1 class="title-text text-xl">10 Rekomendasi Spot Snorkeling</h1>
                     <h5 class="text-base truncate">Indonesia, dengan kekayaan alam bawah lautnya yang luar biasa,
                         menjadi destinasi impian bagi para
                         pecinta snorkeling.</h5>
+                    <p class="mt-3 text-sm text-gray-600">30 Sept</p>
                 </div>
             </div>
         </section>
@@ -294,7 +279,8 @@
                         </svg>
                     </button>
                     <div class="faq-content mt-2 text-gray-600 hidden">
-                        Umumnya bulan April hingga Oktober adalah musim terbaik karena cuaca cerah dan laut lebih tenang.
+                        Umumnya bulan April hingga Oktober adalah musim terbaik karena cuaca cerah dan laut lebih
+                        tenang.
                     </div>
                 </div>
 
@@ -323,7 +309,8 @@
                         </svg>
                     </button>
                     <div class="faq-content mt-2 text-gray-600 hidden">
-                        Mulai dari terumbu karang, ikan tropis berwarna-warni, penyu, manta ray, hingga hiu karang bisa ditemukan di beberapa lokasi.
+                        Mulai dari terumbu karang, ikan tropis berwarna-warni, penyu, manta ray, hingga hiu karang bisa
+                        ditemukan di beberapa lokasi.
                     </div>
                 </div>
 
@@ -337,13 +324,59 @@
                         </svg>
                     </button>
                     <div class="faq-content mt-2 text-gray-600 hidden">
-                        Ya, snorkeling tidak memerlukan sertifikat. Sertifikat hanya diperlukan untuk diving di kedalaman tertentu.
+                        Ya, snorkeling tidak memerlukan sertifikat. Sertifikat hanya diperlukan untuk diving di
+                        kedalaman tertentu.
                     </div>
                 </div>
             </div>
         </section>
 
     </main>
+
+    <footer id="contact" class="grid grid-cols-1 md:grid-cols-2 py-22 px-3 md:px-16 bg-sky-700 text-blue-50 gap-12">
+        <div class="">
+            <h1 class="title-text text-4xl">Oceanesia</h1>
+            <h2 class="text-lg">Discover Indonesia's Hidden Underwater Paradise</h2>
+
+            <form action="#" class="mt-8">
+                <fieldset>
+                    <legend class="text-3xl">Sign up for our newsletter</legend>
+                    <div class="border-b w-[400px] flex justify-between items-center">
+                        <input class="py-5 mt-2 w-full" type="text" placeholder="Enter your email">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#FFFFFF"
+                            viewBox="0 0 256 256">
+                            <path
+                                d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z">
+                            </path>
+                        </svg>
+                    </div>
+                </fieldset>
+            </form>
+        </div>
+        <div class="flex gap-5">
+            <ul class="mx-5 text-lg">
+                <li class="mb-1 title-text font-bold">Quick Links</li>
+                <li class="pb-1 hover:underline"><a href="index.html">Home</a></li>
+                <li class="pb-1 hover:underline"><a href="#features">Our Features</a></li>
+                <li class="pb-1 hover:underline"><a href="#articles">Articles</a></li>
+                <li class="pb-1 hover:underline"><a href="#footer">Contact</a></li>
+            </ul>
+            <ul class="mx-5 text-lg">
+                <li class="mb-1 title-text font-bold">Contacts</li>
+                <li class="pb-1 hover:underline"><a href="#">Instagram</a></li>
+                <li class="pb-1 hover:underline"><a href="#">Twitter</a></li>
+                <li class="pb-1 hover:underline"><a href="#">Facebook</a></li>
+                <li class="pb-1 hover:underline"><a href="#">Whatsapp</a></li>
+            </ul>
+            <ul class="mx-5 text-lg">
+                <li class="mb-1 title-text font-bold">Source</li>
+                <li class="pb-1 hover:underline"><a href="#">Google</a></li>
+                <li class="pb-1 hover:underline"><a href="#">Unsplash</a></li>
+                <li class="pb-1 hover:underline"><a href="#">Seacrush</a></li>
+                <li class="pb-1 hover:underline"><a href="#">TailwindCSS</a></li>
+            </ul>
+        </div>
+    </footer>
 
     <script src="script.js"></script>
 </body>
