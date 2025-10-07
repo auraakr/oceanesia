@@ -5,8 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <!-- <link rel="stylesheet" href="style.css"> -->
-     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
     <title>Oceanesia | Diving and Snorkeling in Indonesia</title>
@@ -23,7 +22,7 @@
     <nav id="navbar"
         class="fixed top-0 left-0 w-full z-20 flex flex-row justify-between items-center px-5 py-3 md:px-12 transition-all duration-300 text-white">
         <div class="">
-            <p class="font-oswald font-regular text-2xl">Oceanesia</p>
+            <a href="/" class="font-oswald font-regular text-2xl">Oceanesia</a>
         </div>
         <div class="nav-list flex items-center gap-5 text-sm md:text-base">
             <a href="/" class="hover:opacity-75">Home</a>
@@ -62,7 +61,7 @@
             <h1 class="font-oswald font-regular text-3xl my-4">What Oceanesia do best for you</h1>
 
             <div class="feature-list grid grid-cols-1 md:grid-cols-4 gap-3 mt-8">
-                <div class="feature p-3 border border-gray-200 rounded shadow hover:shadow-lg">
+                <div class="feature p-3 border border-gray-200 rounded hover:shadow-lg hover:shadow-sky-700/50">
                     <div class="icon p-3 rounded-lg bg-blue-100 border border-blue-200" style="width: 45px;">
                         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#1D4ED8"
                             viewBox="0 0 256 256">
@@ -75,7 +74,7 @@
                     <p>Temukan informasi detail mulai dari kondisi laut, musim terbaik, hingga marine life yang bisa
                         kamu lihat.</p>
                 </div>
-                <div class="feature p-3 border border-gray-200 rounded shadow hover:shadow-lg">
+                <div class="feature p-3 border border-gray-200 rounded hover:shadow-lg hover:shadow-sky-700/50">
                     <div class="icon p-3 rounded-lg bg-red-100 border border-red-200" style="width: 45px;">
                         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#B91C1C"
                             viewBox="0 0 256 256">
@@ -87,7 +86,7 @@
                     <h2 class="font-oswald font-regular text-lg mt-3">Interactive Map</h2>
                     <p>Jelajahi spot diving dan snorkeling terbaik di seluruh Indonesia lewat peta interaktif.</p>
                 </div>
-                <div class="feature p-3 border border-gray-200 rounded shadow hover:shadow-lg">
+                <div class="feature p-3 border border-gray-200 rounded hover:shadow-lg hover:shadow-sky-700/50">
                     <div class="icon p-3 rounded-lg bg-yellow-100 border border-yellow-200" style="width: 45px;">
                         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#B45309"
                             viewBox="0 0 256 256">
@@ -100,7 +99,7 @@
                     <p>Dapatkan rekomendasi transportasi, akomodasi, serta tips keamanan untuk pengalaman menyelam yang
                         nyaman.</p>
                 </div>
-                <div class="feature p-3 border border-gray-200 rounded shadow hover:shadow-lg">
+                <div class="feature p-3 border border-gray-200 rounded hover:shadow-lg hover:shadow-sky-700/50">
                     <div class="icon p-3 rounded-lg bg-green-100 border border-green-200" style="width: 45px;">
                         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#15803D"
                             viewBox="0 0 256 256">
@@ -121,7 +120,7 @@
                 <p class="text-xs font-bold">✨ Top sites</p>
             </div>
             <h1 class="font-oswald font-regular text-3xl my-4 text-center">Most visited diving and snorkeling sites in Indonesia</h1>
-            <div class="diving-list grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
+            <div class="diving-list grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 mt-8">
                 <a href="detail.html">
                     <div class="diving relative w-auto h-[400px] overflow-hidden rounded group">
                         <div
@@ -229,7 +228,7 @@
                 <div class="article mb-4">
                     <img class="rounded w-full h-[200px] object-cover" src="images/padangbai.jpg" alt="">
                     <p class="my-3 text-sm text-gray-600">By Jane Doe</p>
-                    <h1 class="font-oswald font-regular text-xl">Simak Tips Diving untuk Pemula Ini!</h1>
+                    <h1 class="font-oswald font-regular text-xl hover:underline hover:underline">Simak Tips Diving untuk Pemula Ini!</h1>
                     <h5 class="text-base truncate">Bagi pemula, diving bisa menjadi aktivitas yang menantang sekaligus
                         menyenangkan. Namun, untuk
                         memastikan pengalaman diving Anda aman dan menyenangkan, diperlukan persiapan yang matang dan
@@ -239,7 +238,7 @@
                 <div class="article mb-4">
                     <img class="rounded w-full h-[200px] object-cover" src="images/komodo.jpg" alt="">
                     <p class="my-3 text-sm text-gray-600">By Aura Putri</p>
-                    <h1 class="font-oswald font-regular text-xl">Wisata Underrated Diving di Indonesia</h1>
+                    <h1 class="font-oswald font-regular text-xl hover:underline">Wisata Underrated Diving di Indonesia</h1>
                     <h5 class="text-base truncate">Sebagai negara kepulauan terbesar di dunia dengan jumlah pulau
                         mencapai 17.000, Indonesia tidak
                         pernah kehabisan destinasi menarik untuk dikunjungi, termasuk pulau wisata underrated yang
@@ -249,7 +248,7 @@
                 <div class="article mb-4">
                     <img class="rounded w-full h-[200px] object-cover" src="images/mandolin.jpg" alt="">
                     <p class="my-3 text-sm text-gray-600">By John Doe</p>
-                    <h1 class="font-oswald font-regular text-xl">10 Rekomendasi Spot Snorkeling</h1>
+                    <h1 class="font-oswald font-regular text-xl hover:underline">10 Rekomendasi Spot Snorkeling</h1>
                     <h5 class="text-base truncate">Indonesia, dengan kekayaan alam bawah lautnya yang luar biasa,
                         menjadi destinasi impian bagi para
                         pecinta snorkeling.</h5>
@@ -265,7 +264,7 @@
             </div>
             <h1 class="font-oswald font-regular text-3xl my-4 text-center">Find answers to your questions here
             </h1>
-            <div class="w-full md:w-[650px]">
+            <div class="w-full md:w-[650px] mt-8 ">
                 <div class="faq-item border-b border-gray-200 py-4">
                     <button
                         class="faq-btn flex justify-between items-center w-full text-left text-lg font-medium text-gray-800 focus:outline-none">
